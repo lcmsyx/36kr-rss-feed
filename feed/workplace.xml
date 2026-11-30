@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/web_zhichang</link>
     <description>36氪 - 职场（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:42:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:43:39 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>向畸形的竞业禁止制度说“不”</title>
+      <link>https://36kr.com/p/4092010363786880</link>
+      <guid isPermaLink="true">https://36kr.com/p/4092010363786880</guid>
+      <pubDate>Mon, 30 Nov 2026 11:08:44 +0000</pubDate>
+      <author>张栋伟</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_ba573a95daa247e3bca4e50ff63d19ac@46958@ai_oswg703372oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;为什么稳定的就业市场让人觉得如此挫败？</description>
+    </item>
     <item>
       <title>产品流程里加了AI提效，咋大家更累了</title>
       <link>https://36kr.com/p/4091784903490178</link>
@@ -72,7 +80,7 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_72b23845caa24c9ea0e286f024abb80e@5091053@ai_oswg931110oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;「比别人早一步学会用 AI」，算不上什么护城河，顶多是一张限时体验卡</description>
     </item>
     <item>
-      <title>推荐序 当旧规则开始失效</title>
+      <title>当旧规则开始失效，如何换轨？</title>
       <link>https://36kr.com/p/4087691249449349</link>
       <guid isPermaLink="true">https://36kr.com/p/4087691249449349</guid>
       <pubDate>Sun, 29 Nov 2026 23:30:39 +0000</pubDate>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 25 Nov 2026 01:02:36 +0000</pubDate>
       <author>高恒说</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261125/v2_2b7c0933e5574fa3abc4a32fd071df34@1743780481@ai_oswg959253oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;浏览仍热络，分享趋谨慎，朋友圈渐失日常。</description>
-    </item>
-    <item>
-      <title>下一个中国，还是中国：百年积淀，麦肯锡四十余年深耕中国</title>
-      <link>https://36kr.com/p/4083198105637761</link>
-      <guid isPermaLink="true">https://36kr.com/p/4083198105637761</guid>
-      <pubDate>Tue, 24 Nov 2026 23:06:38 +0000</pubDate>
-      <author>36氪领读</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261124/v2_543660310bbe41de83dd354439ce8bc3@000000_oswg31411oswg800oswg341_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;麦肯锡资深顾问合著《下一个中国，还是中国》正式发售</description>
     </item>
   </channel>
 </rss>

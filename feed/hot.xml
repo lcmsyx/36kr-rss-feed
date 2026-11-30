@@ -5,7 +5,7 @@
     <link>https://36kr.com/hot-list/catalog</link>
     <description>36氪 - 热门榜（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:42:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:43:28 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
     <item>
       <title>8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新</title>
@@ -32,14 +32,6 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_3300c65f9c034e9aa4bb2d777d40b710@5091053@ai_oswg890449oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>为什么年轻人的二级市场，都在崩盘</title>
-      <link>https://36kr.com/p/4090827440748935</link>
-      <guid isPermaLink="true">https://36kr.com/p/4090827440748935</guid>
-      <pubDate>Mon, 30 Nov 2026 01:47:13 +0000</pubDate>
-      <author>20社</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_232aec55955f4afda8cb76ebf91b361b@5091053@ai_oswg803102oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>第一批靠 AI 短剧发财的人，已经被裁员了</title>
       <link>https://36kr.com/p/4091435677940358</link>
       <guid isPermaLink="true">https://36kr.com/p/4091435677940358</guid>
@@ -48,12 +40,12 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_72b23845caa24c9ea0e286f024abb80e@5091053@ai_oswg931110oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>仅隔9天，AI再破全实域广义黎曼猜想，00后华人带队再辟菲奖难题新路</title>
-      <link>https://36kr.com/p/4091546395769475</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091546395769475</guid>
-      <pubDate>Mon, 30 Nov 2026 01:01:52 +0000</pubDate>
-      <author>新智元</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_2d3fde84aed54715b2bb48a1cb9350ed@5091053@ai_oswg826170oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+      <title>为什么年轻人的二级市场，都在崩盘</title>
+      <link>https://36kr.com/p/4090827440748935</link>
+      <guid isPermaLink="true">https://36kr.com/p/4090827440748935</guid>
+      <pubDate>Mon, 30 Nov 2026 01:47:13 +0000</pubDate>
+      <author>20社</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_232aec55955f4afda8cb76ebf91b361b@5091053@ai_oswg803102oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>“AI股神”167页内部信曝光：A社之外，皆为输家</title>
@@ -62,6 +54,14 @@
       <pubDate>Mon, 30 Nov 2026 01:44:43 +0000</pubDate>
       <author>量子位</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_6a4995f38977405383ed3ba7bb5d9425@5091053@ai_oswg930492oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>仅隔9天，AI再破全实域广义黎曼猜想，00后华人带队再辟菲奖难题新路</title>
+      <link>https://36kr.com/p/4091546395769475</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091546395769475</guid>
+      <pubDate>Mon, 30 Nov 2026 01:01:52 +0000</pubDate>
+      <author>新智元</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_2d3fde84aed54715b2bb48a1cb9350ed@5091053@ai_oswg826170oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>DeepSeek「梦女」忙搬家，AI角色扮演也走到了十字路口</title>
@@ -104,6 +104,22 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_b058b32cebbc49c5acebd85458264343@5091053@ai_oswg853255oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI“杀死”新人</title>
+      <link>https://36kr.com/p/4091913817586312</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091913817586312</guid>
+      <pubDate>Mon, 30 Nov 2026 07:25:15 +0000</pubDate>
+      <author>字母榜</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_9f6ccd21e8474354b9a680d9055d3de0@000000@ai_oswg177616oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude连生图模型都没有，为什么能做出史上最牛PPT</title>
+      <link>https://36kr.com/p/4092158962008584</link>
+      <guid isPermaLink="true">https://36kr.com/p/4092158962008584</guid>
+      <pubDate>Mon, 30 Nov 2026 11:39:54 +0000</pubDate>
+      <author>爱范儿</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_3ddac8bf0dde4ef08dce106419329ce8@46958@ai_oswg971348oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI奇点已经到来？马斯克：Yes</title>
       <link>https://36kr.com/p/4090585763543681</link>
       <guid isPermaLink="true">https://36kr.com/p/4090585763543681</guid>
@@ -128,6 +144,14 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_7f1ecf6ed8844bc18ac899c9496db7d5@5091053@ai_oswg699795oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Anthropic要跑？马斯克急寻大租客</title>
+      <link>https://36kr.com/p/4091985228994181</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091985228994181</guid>
+      <pubDate>Mon, 30 Nov 2026 09:11:08 +0000</pubDate>
+      <author>字母AI</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_ea80ddc4789c48e0a1ab06ba1b9751a2@46958@ai_oswg889152oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态</title>
       <link>https://36kr.com/p/4091712106363524</link>
       <guid isPermaLink="true">https://36kr.com/p/4091712106363524</guid>
@@ -142,6 +166,14 @@
       <pubDate>Mon, 30 Nov 2026 03:39:54 +0000</pubDate>
       <author>Odaily星球日报</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_70c21895ed224873ad80c9a558436941@5091053@ai_oswg843067oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI短剧，正把游戏踹下吸金王座</title>
+      <link>https://36kr.com/p/4088007390345860</link>
+      <guid isPermaLink="true">https://36kr.com/p/4088007390345860</guid>
+      <pubDate>Mon, 30 Nov 2026 02:43:28 +0000</pubDate>
+      <author>道总有理</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_37b98dc1d77444949f086d36995c3575@5091053@ai_oswg1011144oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧</title>
@@ -160,20 +192,20 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_ae174e2e64634f128fad1536f7037a32@5091053@ai_oswg911836oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>具身智能的下一场产业革命</title>
+      <link>https://36kr.com/p/4091639293934214</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091639293934214</guid>
+      <pubDate>Mon, 30 Nov 2026 02:31:04 +0000</pubDate>
+      <author>晓曦</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_be463538e3b845f788169fc80a914902@11416942_oswg877022oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>打工人羡慕哭的新增小长假，把家长和老师都难住了</title>
       <link>https://36kr.com/p/4090110263605894</link>
       <guid isPermaLink="true">https://36kr.com/p/4090110263605894</guid>
       <pubDate>Mon, 30 Nov 2026 01:00:39 +0000</pubDate>
       <author>新周刊</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_f771834c1e7941e7b86ddfdd9d085443@5091053@ai_oswg1174138oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI短剧，正把游戏踹下吸金王座</title>
-      <link>https://36kr.com/p/4088007390345860</link>
-      <guid isPermaLink="true">https://36kr.com/p/4088007390345860</guid>
-      <pubDate>Mon, 30 Nov 2026 02:43:28 +0000</pubDate>
-      <author>道总有理</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_37b98dc1d77444949f086d36995c3575@5091053@ai_oswg1011144oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>豆包App要用「小豆」深度激活4.19亿月活用户</title>
@@ -192,6 +224,14 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_3db18e9e0b2746e98ad0b9afe0d10168@5091053@ai_oswg1063450oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>李开复：黄仁勋曾登门请教DeepSeek团队</title>
+      <link>https://36kr.com/p/4091868685007238</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091868685007238</guid>
+      <pubDate>Mon, 30 Nov 2026 07:29:16 +0000</pubDate>
+      <author>36氪的朋友们</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_d715bb018d884a92874802c6f16c5043@46958@ai_oswg795660oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>梁文锋“量化”聊天</title>
       <link>https://36kr.com/p/4088914171319941</link>
       <guid isPermaLink="true">https://36kr.com/p/4088914171319941</guid>
@@ -200,12 +240,20 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_7a69e7d16cba4505b6eb186e556aa8d9@5091053@ai_oswg891284oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>神仙外企SAP裁员10000，员工焦虑观望</title>
-      <link>https://36kr.com/p/4091643180169608</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091643180169608</guid>
-      <pubDate>Mon, 30 Nov 2026 02:42:55 +0000</pubDate>
-      <author>大咖科技</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_342c1d9205c144fa9da08cc8be2c8c8e@5091053@ai_oswg954265oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+      <title>马斯克围观“Claude攻破RSA”，反转了</title>
+      <link>https://36kr.com/p/4091800191105673</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091800191105673</guid>
+      <pubDate>Mon, 30 Nov 2026 07:44:21 +0000</pubDate>
+      <author>量子位</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_ed351bc92f1f4da1a5c07701b2fc83e5@000000@ai_oswg439747oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCP大更新，和Skills合体了，能跑Agent自主循环</title>
+      <link>https://36kr.com/p/4091800203131272</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091800203131272</guid>
+      <pubDate>Mon, 30 Nov 2026 07:43:08 +0000</pubDate>
+      <author>量子位</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_4832236c9e9e43d68fcb80c934635def@000000@ai_oswg225234oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>围攻英伟达</title>
@@ -216,12 +264,12 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_f7aa8f581ea246d5a1a11ec14971cb9f@5091053@ai_oswg996157oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>具身智能的下一场产业革命</title>
-      <link>https://36kr.com/p/4091639293934214</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091639293934214</guid>
-      <pubDate>Mon, 30 Nov 2026 02:31:04 +0000</pubDate>
-      <author>晓曦</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_be463538e3b845f788169fc80a914902@11416942_oswg877022oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
+      <title>神仙外企SAP裁员10000，员工焦虑观望</title>
+      <link>https://36kr.com/p/4091643180169608</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091643180169608</guid>
+      <pubDate>Mon, 30 Nov 2026 02:42:55 +0000</pubDate>
+      <author>大咖科技</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_342c1d9205c144fa9da08cc8be2c8c8e@5091053@ai_oswg954265oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>36氪首发丨药物化学博士做量子芯片，获国富量子等投资，已握数千万元订单</title>
@@ -232,12 +280,20 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_d4b429d26de64460a827fa032866e745@6221844_oswg119250oswg600oswg400_img_png" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AI“杀死”新人</title>
-      <link>https://36kr.com/p/4091913817586312</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091913817586312</guid>
-      <pubDate>Mon, 30 Nov 2026 07:25:15 +0000</pubDate>
-      <author>字母榜</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_9f6ccd21e8474354b9a680d9055d3de0@000000@ai_oswg177616oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+      <title>马斯克再现大手笔收购，把德国百年机床厂买了</title>
+      <link>https://36kr.com/p/4091629155334537</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091629155334537</guid>
+      <pubDate>Mon, 30 Nov 2026 02:42:26 +0000</pubDate>
+      <author>超电实验室</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_a32bfdd153674c7e82b03d67b6f9b4c9@5091053@ai_oswg989701oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>谷歌连发“王炸”模型，DeepMind新帅揭秘</title>
+      <link>https://36kr.com/p/4091651191224962</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091651191224962</guid>
+      <pubDate>Mon, 30 Nov 2026 02:53:30 +0000</pubDate>
+      <author>36氪的朋友们</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_bf877742d2bb4b488e26c99a3f04067c@5091053@ai_oswg802511oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>不要轻易把付款的权力，交给你的Agent</title>
@@ -256,132 +312,12 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_0035f00499fa4cc98116845e192ebe0b@5091053@ai_oswg815013oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>谷歌连发“王炸”模型，DeepMind新帅揭秘</title>
-      <link>https://36kr.com/p/4091651191224962</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091651191224962</guid>
-      <pubDate>Mon, 30 Nov 2026 02:53:30 +0000</pubDate>
-      <author>36氪的朋友们</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_bf877742d2bb4b488e26c99a3f04067c@5091053@ai_oswg802511oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>马斯克再现大手笔收购，把德国百年机床厂买了</title>
-      <link>https://36kr.com/p/4091629155334537</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091629155334537</guid>
-      <pubDate>Mon, 30 Nov 2026 02:42:26 +0000</pubDate>
-      <author>超电实验室</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_a32bfdd153674c7e82b03d67b6f9b4c9@5091053@ai_oswg989701oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Token经济时代，中国云厂商开始分道扬镳</title>
-      <link>https://36kr.com/p/4091537184323975</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091537184323975</guid>
-      <pubDate>Mon, 30 Nov 2026 00:59:16 +0000</pubDate>
-      <author>光锥智能</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_c4e86467806d4e63ba5d4a40019d9c8b@5091053@ai_oswg760899oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>全球AI数学大会战，48小时攻破2400道难题，幕后竟是18岁少年</title>
-      <link>https://36kr.com/p/4091472051206528</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091472051206528</guid>
-      <pubDate>Mon, 30 Nov 2026 00:10:13 +0000</pubDate>
-      <author>新智元</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_ecbc369fae9643a1885ae01cb95566bd@5091053@ai_oswg1157490oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>李开复：黄仁勋曾登门请教DeepSeek团队</title>
-      <link>https://36kr.com/p/4091868685007238</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091868685007238</guid>
-      <pubDate>Mon, 30 Nov 2026 07:29:16 +0000</pubDate>
-      <author>36氪的朋友们</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_d715bb018d884a92874802c6f16c5043@46958@ai_oswg795660oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PCB，再发预警</title>
-      <link>https://36kr.com/p/4090194718538372</link>
-      <guid isPermaLink="true">https://36kr.com/p/4090194718538372</guid>
-      <pubDate>Mon, 30 Nov 2026 01:02:05 +0000</pubDate>
-      <author>半导体行业观察</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_2278c52750804082833c4b54ef752600@5091053@ai_oswg1094310oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>买了宝妈同款的创业AI主机后，我被人当傻子了</title>
-      <link>https://36kr.com/p/4091451062925954</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091451062925954</guid>
-      <pubDate>Mon, 30 Nov 2026 00:45:55 +0000</pubDate>
-      <author>差评</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_ccd76fa859b1497198994e9161ee6019@5091053@ai_oswg953398oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>审稿人匿名的时代结束了，Claude一句话就能找出谁是谁</title>
-      <link>https://36kr.com/p/4090268905601668</link>
-      <guid isPermaLink="true">https://36kr.com/p/4090268905601668</guid>
-      <pubDate>Mon, 30 Nov 2026 00:48:08 +0000</pubDate>
-      <author>量子位</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_f1bdae89d998413982442b883d289df3@5091053@ai_oswg941968oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI时代，比押对方向更重要的，是留在牌桌上</title>
-      <link>https://36kr.com/p/4091555381705092</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091555381705092</guid>
-      <pubDate>Mon, 30 Nov 2026 02:20:52 +0000</pubDate>
-      <author>中欧国际工商学院</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_2cf5b16f9115429ab7f40004a6d1657d@5091053@ai_oswg757923oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人</title>
-      <link>https://36kr.com/p/4091649763383170</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091649763383170</guid>
-      <pubDate>Mon, 30 Nov 2026 02:57:41 +0000</pubDate>
-      <author>Tech商业</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_fec18bc7b8534f2f80805a5df22eb5e5@5091053@ai_oswg924275oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>从狂热到冷静，AI硬件还在等待自己的“iPhone时刻”</title>
-      <link>https://36kr.com/p/4091703267555720</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091703267555720</guid>
-      <pubDate>Mon, 30 Nov 2026 03:40:27 +0000</pubDate>
-      <author>深响</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_00ead1105405428f9ea6573c4d2a9b80@5091053@ai_oswg1013695oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>马云芯事</title>
-      <link>https://36kr.com/p/4090241219450757</link>
-      <guid isPermaLink="true">https://36kr.com/p/4090241219450757</guid>
-      <pubDate>Mon, 30 Nov 2026 00:47:40 +0000</pubDate>
-      <author>版面之外</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_cda7e92ba84d41a7b2f8b2150a29803f@5091053@ai_oswg935422oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>造 HBM 的，开始给台积电交租</title>
-      <link>https://36kr.com/p/4091677867530118</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091677867530118</guid>
-      <pubDate>Mon, 30 Nov 2026 03:40:41 +0000</pubDate>
-      <author>大G看科技</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_d88cdbf5cc20456094fafea3fba8eb78@5091053@ai_oswg916470oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>杀入Billboard，单曲播放量3500万次，4人团队小众App正凭“免费无限”改写AI音乐？</title>
-      <link>https://36kr.com/p/4091667894761864</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091667894761864</guid>
-      <pubDate>Mon, 30 Nov 2026 03:05:30 +0000</pubDate>
-      <author>扬帆出海</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_22136a31f7a44ae396ac8e9e1ee9eb92@5091053@ai_oswg791916oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>给车充电也挣钱，当50万千瓦时送出之后，补贴退坡，一度电还能赚几毛？</title>
-      <link>https://36kr.com/p/4091693018961800</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091693018961800</guid>
-      <pubDate>Mon, 30 Nov 2026 03:57:57 +0000</pubDate>
-      <author>财能圈</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_44134d5b40fe45cf80e9e1dd5fc1773a@5091053@ai_oswg1013270oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</title>
-      <link>https://36kr.com/p/4091422261901700</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091422261901700</guid>
-      <pubDate>Mon, 30 Nov 2026 00:11:25 +0000</pubDate>
-      <author>量子位</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_9f590ca772d34f7db5eb139673486427@5091053@ai_oswg1034348oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+      <title>“AI六小虎”三年考，谁在领跑？谁在掉队的路上？</title>
+      <link>https://36kr.com/p/4091764346869634</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091764346869634</guid>
+      <pubDate>Mon, 30 Nov 2026 07:58:04 +0000</pubDate>
+      <author>AI价值官</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_3a3419bd825f4cc594218916ff179bf2@000000_oswg52798oswg961oswg410_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>硬氪首发丨上交系物理AI公司获蚂蚁、元璟领投数亿元，数据综合成本低于行业30%</title>
@@ -392,6 +328,54 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_fc785b79f005420bb946ec3fb4d91dbc@000000_oswg26247oswg1280oswg544_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>全球AI数学大会战，48小时攻破2400道难题，幕后竟是18岁少年</title>
+      <link>https://36kr.com/p/4091472051206528</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091472051206528</guid>
+      <pubDate>Mon, 30 Nov 2026 00:10:13 +0000</pubDate>
+      <author>新智元</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_ecbc369fae9643a1885ae01cb95566bd@5091053@ai_oswg1157490oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Token经济时代，中国云厂商开始分道扬镳</title>
+      <link>https://36kr.com/p/4091537184323975</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091537184323975</guid>
+      <pubDate>Mon, 30 Nov 2026 00:59:16 +0000</pubDate>
+      <author>光锥智能</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_c4e86467806d4e63ba5d4a40019d9c8b@5091053@ai_oswg760899oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>从狂热到冷静，AI硬件还在等待自己的“iPhone时刻”</title>
+      <link>https://36kr.com/p/4091703267555720</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091703267555720</guid>
+      <pubDate>Mon, 30 Nov 2026 03:40:27 +0000</pubDate>
+      <author>深响</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_00ead1105405428f9ea6573c4d2a9b80@5091053@ai_oswg1013695oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI时代，比押对方向更重要的，是留在牌桌上</title>
+      <link>https://36kr.com/p/4091555381705092</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091555381705092</guid>
+      <pubDate>Mon, 30 Nov 2026 02:20:52 +0000</pubDate>
+      <author>中欧国际工商学院</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_2cf5b16f9115429ab7f40004a6d1657d@5091053@ai_oswg757923oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>审稿人匿名的时代结束了，Claude一句话就能找出谁是谁</title>
+      <link>https://36kr.com/p/4090268905601668</link>
+      <guid isPermaLink="true">https://36kr.com/p/4090268905601668</guid>
+      <pubDate>Mon, 30 Nov 2026 00:48:08 +0000</pubDate>
+      <author>量子位</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_f1bdae89d998413982442b883d289df3@5091053@ai_oswg941968oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>买了宝妈同款的创业AI主机后，我被人当傻子了</title>
+      <link>https://36kr.com/p/4091451062925954</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091451062925954</guid>
+      <pubDate>Mon, 30 Nov 2026 00:45:55 +0000</pubDate>
+      <author>差评</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_ccd76fa859b1497198994e9161ee6019@5091053@ai_oswg953398oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？</title>
       <link>https://36kr.com/p/4091598175983494</link>
       <guid isPermaLink="true">https://36kr.com/p/4091598175983494</guid>
@@ -400,12 +384,28 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_b1440e2e1b8d49ed8a12362eb8c5670a@5091053@ai_oswg849019oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>万万没想到，现在的楼盘连过道都卷</title>
-      <link>https://36kr.com/p/4091691067177608</link>
-      <guid isPermaLink="true">https://36kr.com/p/4091691067177608</guid>
-      <pubDate>Mon, 30 Nov 2026 03:31:52 +0000</pubDate>
-      <author>真叫卢俊</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_249a92896b89452b804bc4e3f369053c@6208419_oswg821951oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
+      <title>PCB，再发预警</title>
+      <link>https://36kr.com/p/4090194718538372</link>
+      <guid isPermaLink="true">https://36kr.com/p/4090194718538372</guid>
+      <pubDate>Mon, 30 Nov 2026 01:02:05 +0000</pubDate>
+      <author>半导体行业观察</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_2278c52750804082833c4b54ef752600@5091053@ai_oswg1094310oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人</title>
+      <link>https://36kr.com/p/4091649763383170</link>
+      <guid isPermaLink="true">https://36kr.com/p/4091649763383170</guid>
+      <pubDate>Mon, 30 Nov 2026 02:57:41 +0000</pubDate>
+      <author>Tech商业</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_fec18bc7b8534f2f80805a5df22eb5e5@5091053@ai_oswg924275oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>马云芯事</title>
+      <link>https://36kr.com/p/4090241219450757</link>
+      <guid isPermaLink="true">https://36kr.com/p/4090241219450757</guid>
+      <pubDate>Mon, 30 Nov 2026 00:47:40 +0000</pubDate>
+      <author>版面之外</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_cda7e92ba84d41a7b2f8b2150a29803f@5091053@ai_oswg935422oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
