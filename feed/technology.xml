@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/technology</link>
     <description>36氪 - 科技（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:43:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:45:11 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>腾讯推出Chatterfly：为何单独做一款语音助手？</title>
+      <link>https://36kr.com/p/4092456360837892</link>
+      <guid isPermaLink="true">https://36kr.com/p/4092456360837892</guid>
+      <pubDate>Mon, 30 Nov 2026 16:25:16 +0000</pubDate>
+      <author>李炤锋</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261201/v2_6bb461e90cb44b919ef63a20a7fe3754@6252890@ai_oswg702258oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;超3万人参与内测，国内收费模式待定</description>
+    </item>
     <item>
       <title>抢了码农的饭碗后，AI厂商又盯上网络安全</title>
       <link>https://36kr.com/p/4092171558748680</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 10:22:19 +0000</pubDate>
       <author>极客邦科技InfoQ</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_14143e5c8e854ffb921e450c5d872fca@000000@ai_oswg226898oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;开发者以为发现了 Bug，官方却称是有意设计。</description>
-    </item>
-    <item>
-      <title>人形机器人开始“打卡”上班，记分牌从台数换成了工时</title>
-      <link>https://36kr.com/p/4092033098463872</link>
-      <guid isPermaLink="true">https://36kr.com/p/4092033098463872</guid>
-      <pubDate>Mon, 30 Nov 2026 09:52:45 +0000</pubDate>
-      <author>洞见新研社</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261130/v2_f2a39686aaef438bb0a8769dffb6b1bd@000000@ai_oswg350122oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;一台机器人开机8小时，不等于干了8小时活。</description>
     </item>
   </channel>
 </rss>
