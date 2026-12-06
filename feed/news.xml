@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/web_news</link>
     <description>36氪 - 最新资讯（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:01:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:00:36 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>一行代码的远方：开源鸿蒙的产业长跑</title>
+      <link>https://36kr.com/p/4100583478133765</link>
+      <guid isPermaLink="true">https://36kr.com/p/4100583478133765</guid>
+      <pubDate>Sun, 06 Dec 2026 13:40:00 +0000</pubDate>
+      <author>36氪品牌</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261206/v2_c6550eefc3054f08a7c7ec78e6a4fb65@6385117_oswg684220oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;从万物互联迈向万物智联，开源鸿蒙的产业长跑正在进入新的阶段。</description>
+    </item>
     <item>
       <title>300平大宅的“时间账本”</title>
       <link>https://36kr.com/p/4100567392044037</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 09:05:19 +0000</pubDate>
       <author>多知网</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261205/v2_0ff71d8b765f4434ba53d55ad5af431e@000000@ai_oswg428622oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;从产品到教学再到教师网络与玩家社群，构建起完整商业生态。</description>
-    </item>
-    <item>
-      <title>英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了</title>
-      <link>https://36kr.com/p/4098800733078793</link>
-      <guid isPermaLink="true">https://36kr.com/p/4098800733078793</guid>
-      <pubDate>Sat, 05 Dec 2026 07:50:50 +0000</pubDate>
-      <author>新智元</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261205/v2_b364e242ff3a40b89ab6d1d05374a02a@000000@ai_oswg388470oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了</description>
     </item>
   </channel>
 </rss>
