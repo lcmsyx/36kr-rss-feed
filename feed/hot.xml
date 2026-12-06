@@ -5,7 +5,7 @@
     <link>https://36kr.com/hot-list/catalog</link>
     <description>36氪 - 热门榜（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:00:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:00:44 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
     <item>
       <title>OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷</title>
@@ -96,22 +96,6 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261206/v2_1775f14350784fc884ad34036942c44b@000000_oswg55325oswg940oswg399_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>GPU与TPU，做对了什么？</title>
-      <link>https://36kr.com/p/4100125818684421</link>
-      <guid isPermaLink="true">https://36kr.com/p/4100125818684421</guid>
-      <pubDate>Sun, 06 Dec 2026 02:35:34 +0000</pubDate>
-      <author>半导体行业观察</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261206/v2_0a17d675a0c64c9083477b0e10db9ddf@000000@ai_oswg152437oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>从台积电手中抢单的最好时机，来了？</title>
-      <link>https://36kr.com/p/4100150306718728</link>
-      <guid isPermaLink="true">https://36kr.com/p/4100150306718728</guid>
-      <pubDate>Sun, 06 Dec 2026 03:50:13 +0000</pubDate>
-      <author>半导体产业纵横</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261206/v2_1c16fc39ee5a41ddaab8ac14bb521e82@000000@ai_oswg297591oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>存储产业的超级周期将在2027年分化</title>
       <link>https://36kr.com/p/4100463706281601</link>
       <guid isPermaLink="true">https://36kr.com/p/4100463706281601</guid>
@@ -126,6 +110,22 @@
       <pubDate>Sun, 06 Dec 2026 09:54:16 +0000</pubDate>
       <author>未来城不落</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261206/v2_a4da7ba74087491d8a58d1de3eaa5972@6208419_oswg1071019oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>从台积电手中抢单的最好时机，来了？</title>
+      <link>https://36kr.com/p/4100150306718728</link>
+      <guid isPermaLink="true">https://36kr.com/p/4100150306718728</guid>
+      <pubDate>Sun, 06 Dec 2026 03:50:13 +0000</pubDate>
+      <author>半导体产业纵横</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261206/v2_1c16fc39ee5a41ddaab8ac14bb521e82@000000@ai_oswg297591oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPU与TPU，做对了什么？</title>
+      <link>https://36kr.com/p/4100125818684421</link>
+      <guid isPermaLink="true">https://36kr.com/p/4100125818684421</guid>
+      <pubDate>Sun, 06 Dec 2026 02:35:34 +0000</pubDate>
+      <author>半导体行业观察</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261206/v2_0a17d675a0c64c9083477b0e10db9ddf@000000@ai_oswg152437oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>湖南两兄弟，把炒板栗做成“排队王”，估值30亿</title>
