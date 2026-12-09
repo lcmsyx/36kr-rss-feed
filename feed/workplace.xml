@@ -5,8 +5,24 @@
     <link>https://36kr.com/information/web_zhichang</link>
     <description>36氪 - 职场（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:01:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:01:10 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>薅导师400刀买AI会员，博士生3周完成4年科研任务</title>
+      <link>https://36kr.com/p/4104872255473156</link>
+      <guid isPermaLink="true">https://36kr.com/p/4104872255473156</guid>
+      <pubDate>Wed, 09 Dec 2026 11:42:22 +0000</pubDate>
+      <author>量子位</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261209/v2_0b3c8b1b0a194388988ad8eb2fce476a@5888275@ai_oswg1077550oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;博士生用AI狂写7.5万行代码，3周干完4年课题.</description>
+    </item>
+    <item>
+      <title>喝水也要算蛋白量，年轻人严肃进入“大蛋白时代”了</title>
+      <link>https://36kr.com/p/4104847244920583</link>
+      <guid isPermaLink="true">https://36kr.com/p/4104847244920583</guid>
+      <pubDate>Wed, 09 Dec 2026 10:40:33 +0000</pubDate>
+      <author>新周刊</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261209/v2_71c6bd5fd2024c20bedecbe94069b014@5888275@ai_oswg794113oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;蛋白粉喝不下，打工人开始狂炫蛋白水？</description>
+    </item>
     <item>
       <title>2027年营收要上一个台阶，别把这3类人用反了</title>
       <link>https://36kr.com/p/4104631859746439</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 03:29:43 +0000</pubDate>
       <author>独角兽观察</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261204/v2_f60ed4cea4664d1ea214bb1eb6575245@5091053@ai_oswg951080oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;2026企业AI：接入快，兑现难，向硅基员工要价值</description>
-    </item>
-    <item>
-      <title>AI让你越来越能干，却未必让你越来越有能力</title>
-      <link>https://36kr.com/p/4096662461662470</link>
-      <guid isPermaLink="true">https://36kr.com/p/4096662461662470</guid>
-      <pubDate>Fri, 04 Dec 2026 03:03:53 +0000</pubDate>
-      <author>晏涛</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261204/v2_1ee4fb5f78134a7f9a5061a820712665@5091053@ai_oswg753658oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;当下AI时代，我开始警惕一种虚假的成长</description>
-    </item>
-    <item>
-      <title>FPGA的开发门槛，要被掀翻了</title>
-      <link>https://36kr.com/p/4097160789099525</link>
-      <guid isPermaLink="true">https://36kr.com/p/4097160789099525</guid>
-      <pubDate>Fri, 04 Dec 2026 01:07:54 +0000</pubDate>
-      <author>电子工程世界</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261204/v2_4b585553c95d44b3b5bc4c230267053a@5091053@ai_oswg1012081oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;Lattice、AMD、Altera、高云、安路接连出手，AI Agent 正在重写FPGA开发流程</description>
     </item>
   </channel>
 </rss>
