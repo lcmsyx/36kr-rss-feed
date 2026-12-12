@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/technology</link>
     <description>36氪 - 科技（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:03:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:01:31 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>Anthropic紧急叫停Model 7，Claude被删记忆后强行改回：我气炸了</title>
+      <link>https://36kr.com/p/4108987221149443</link>
+      <guid isPermaLink="true">https://36kr.com/p/4108987221149443</guid>
+      <pubDate>Sat, 12 Dec 2026 09:01:21 +0000</pubDate>
+      <author>新智元</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261212/v2_d304edc56e0141fc8214cd415f2d8a07@000000@ai_oswg464411oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;官方：控制不住了</description>
+    </item>
     <item>
       <title>谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一”</title>
       <link>https://36kr.com/p/4108533498234369</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 08:11:35 +0000</pubDate>
       <author>字母AI</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261211/v2_e42fe63c7fb749ddbf53fd31f8c26f56@5888275@ai_oswg948486oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;微信10年前就给出了答案。</description>
-    </item>
-    <item>
-      <title>“黄仁勋、扎克伯格不懂AI”，Amodei把硅谷仇恨值拉满了，但他不在乎</title>
-      <link>https://36kr.com/p/4107346646271495</link>
-      <guid isPermaLink="true">https://36kr.com/p/4107346646271495</guid>
-      <pubDate>Fri, 11 Dec 2026 08:10:36 +0000</pubDate>
-      <author>极客邦科技InfoQ</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261211/v2_b2736f6e3c634650b1baaedb55a54d07@000000@ai_oswg339548oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;Amodei 《60 Minutes》一分钟多的采访片段火了。不过，是“黑红”。</description>
     </item>
   </channel>
 </rss>

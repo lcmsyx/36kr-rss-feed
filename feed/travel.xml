@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/travel</link>
     <description>36氪 - 旅行（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:01:38 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>张雪对手宣布破产</title>
+      <link>https://36kr.com/p/4108946500945664</link>
+      <guid isPermaLink="true">https://36kr.com/p/4108946500945664</guid>
+      <pubDate>Sat, 12 Dec 2026 08:09:28 +0000</pubDate>
+      <author>投资界</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261212/v2_e54ad10748a7468797df0fcdf0ed936d@000000@ai_oswg374702oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;产业洗牌。</description>
+    </item>
     <item>
       <title>玛莎拉蒂牵手鸿蒙智行，落魄贵族到中国找出路</title>
       <link>https://36kr.com/p/4107339810899716</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 07:46:56 +0000</pubDate>
       <author>东针商略</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261207/v2_b6c94043f72c49b3976096e3329fe881@5888275@ai_oswg864543oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;活下去有机会，赢回来很难</description>
-    </item>
-    <item>
-      <title>英伟达芯片，被弃用</title>
-      <link>https://36kr.com/p/4101479165707270</link>
-      <guid isPermaLink="true">https://36kr.com/p/4101479165707270</guid>
-      <pubDate>Mon, 07 Dec 2026 03:48:45 +0000</pubDate>
-      <author>半导体行业观察</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261207/v2_0121543cff804718a90b5b692d458d5b@000000@ai_oswg394697oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;蔚小理自研智驾芯片规模化，中国车芯格局生变</description>
     </item>
   </channel>
 </rss>

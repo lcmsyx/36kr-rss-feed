@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/web_recommend</link>
     <description>36氪 - 推荐（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:03:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:01:30 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>小红书的社交能力实验</title>
+      <link>https://36kr.com/p/4108628481640194</link>
+      <guid isPermaLink="true">https://36kr.com/p/4108628481640194</guid>
+      <pubDate>Sat, 12 Dec 2026 04:07:09 +0000</pubDate>
+      <author>全天候科技</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261212/v2_008fb7c2207643e597e3163d050ee795@1200352198_oswg1075669oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;从内容推荐到关系匹配</description>
+    </item>
     <item>
       <title>创新药百亿BD大单扎堆，天价交易挤去水分还剩几何？</title>
       <link>https://36kr.com/p/4108485345724164</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 01:53:12 +0000</pubDate>
       <author>20社</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261210/v2_3fd58fb0939a43039a8aee37799504fc@000000@ai_oswg310876oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;抗衰也要靠审美</description>
-    </item>
-    <item>
-      <title>一款游戏的巅峰，整个行业的窄门</title>
-      <link>https://36kr.com/p/4107054961755910</link>
-      <guid isPermaLink="true">https://36kr.com/p/4107054961755910</guid>
-      <pubDate>Fri, 11 Dec 2026 01:52:45 +0000</pubDate>
-      <author>雪豹财经社</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261211/v2_29321bccadbf49d7a8d8bd070f8838df@000000@ai_oswg282584oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;当造梦成为巨人的特权</description>
     </item>
   </channel>
 </rss>
