@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/technology</link>
     <description>36氪 - 科技（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:07:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:30:18 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>《时代》年度人物的事，能叫偷书吗？</title>
+      <link>https://36kr.com/p/4109077181597186</link>
+      <guid isPermaLink="true">https://36kr.com/p/4109077181597186</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <author>爱范儿</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261212/v2_9a657c99bced444b98152ae68f16f3be@000000@ai_oswg317140oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;他们对于智能的理解走得太远，对于人的理解却没跟上脚步</description>
+    </item>
     <item>
       <title>Anthropic紧急叫停Model 7，Claude被删记忆后强行改回：我气炸了</title>
       <link>https://36kr.com/p/4108987221149443</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 08:19:35 +0000</pubDate>
       <author>时氪分享</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261211/v2_ccac8a58873b46e4a7c45d45d20741e5@39566_oswg36459oswg600oswg400_img_png" /&gt;&lt;/p&gt;由西云数据运营的亚马逊云科技中国（宁夏）区域上线九周年</description>
-    </item>
-    <item>
-      <title>Claude 也在学微信，“小程序广场”上线</title>
-      <link>https://36kr.com/p/4107431734531972</link>
-      <guid isPermaLink="true">https://36kr.com/p/4107431734531972</guid>
-      <pubDate>Fri, 11 Dec 2026 08:11:35 +0000</pubDate>
-      <author>字母AI</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261211/v2_e42fe63c7fb749ddbf53fd31f8c26f56@5888275@ai_oswg948486oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;微信10年前就给出了答案。</description>
     </item>
   </channel>
 </rss>
