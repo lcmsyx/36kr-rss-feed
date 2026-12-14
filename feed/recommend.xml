@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/web_recommend</link>
     <description>36氪 - 推荐（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:00:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:01:00 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>对AI极度悲观？大摩相信“最坏情景”已不会发生了，但“抄底时间”也没到</title>
+      <link>https://36kr.com/p/4111989122090501</link>
+      <guid isPermaLink="true">https://36kr.com/p/4111989122090501</guid>
+      <pubDate>Mon, 14 Dec 2026 11:53:46 +0000</pubDate>
+      <author>36氪的朋友们</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261214/v2_2d23cc5880304ae2ace9eaa422593da3@5888275@ai_oswg1028130oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;如今，英伟达10-Q与NDAA先后落地，分别拆除了“账面利润”和“终端需求”上的引信。但真正卡住AI资本开支咽喉的信用资金流，以及针对英伟达的监管调查，仍未给出答案。</description>
+    </item>
     <item>
       <title>一周要闻·阿联酋&amp;卡塔尔｜微信支付与阿布扎比投资办公室达成合作；卡塔尔公布2027年财政预算</title>
       <link>https://36kr.com/p/4111831325427204</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 00:47:50 +0000</pubDate>
       <author>爱范儿</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261214/v2_e31b3967fbf24267973bae73ec6a243c@5091053@ai_oswg1091955oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;没拿过一美元，还不算真大佬</description>
-    </item>
-    <item>
-      <title>震撼，OpenAI扩展黎曼猜想验证全通过，Claude 23分钟验完</title>
-      <link>https://36kr.com/p/4111321727190793</link>
-      <guid isPermaLink="true">https://36kr.com/p/4111321727190793</guid>
-      <pubDate>Mon, 14 Dec 2026 00:47:08 +0000</pubDate>
-      <author>新智元</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261214/v2_7c9640e5b43648eeb99b37a08d79657e@5091053@ai_oswg943365oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;OpenAI三大世界级猜想Lean形式化证明获硬核检验</description>
     </item>
   </channel>
 </rss>
