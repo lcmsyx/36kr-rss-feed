@@ -5,8 +5,48 @@
     <link>https://36kr.com/information/technology</link>
     <description>36氪 - 科技（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:02:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:01:07 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>怎么把普通内存卖得比HBM还赚钱，有人做到了</title>
+      <link>https://36kr.com/p/4118788751316871</link>
+      <guid isPermaLink="true">https://36kr.com/p/4118788751316871</guid>
+      <pubDate>Sat, 19 Dec 2026 09:22:19 +0000</pubDate>
+      <author>冯大白</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261219/v2_b5ec1be05b64430fb609a7e15da780e0@5892437@ai_oswg852160oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;今年一季度，给AI服务器里的CPU配内存条，一度比给GPU供高带宽内存（HBM）还赚钱。三星两笔生意都做。</description>
+    </item>
+    <item>
+      <title>被大模型折腾了一年，Linux“二号人物”坦言：Al翻出几十年的旧账，接下来18个月会很难熬</title>
+      <link>https://36kr.com/p/4118775429271555</link>
+      <guid isPermaLink="true">https://36kr.com/p/4118775429271555</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:41 +0000</pubDate>
+      <author>极客邦科技InfoQ</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261219/v2_bd491a4c3483410992f18d6c9c482d24@000000@ai_oswg339458oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;AI在翻软件行业几十年的旧账，开源维护者快忙不过来了。</description>
+    </item>
+    <item>
+      <title>AI短剧，吃不了IP这碗“饭”</title>
+      <link>https://36kr.com/p/4118658869563401</link>
+      <guid isPermaLink="true">https://36kr.com/p/4118658869563401</guid>
+      <pubDate>Sat, 19 Dec 2026 06:38:27 +0000</pubDate>
+      <author>道总有理</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261219/v2_08cd3f84aeb0448cbab8a0b157366478@000000@ai_oswg22769oswg1080oswg460_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;短期热度撑不起长期生意。</description>
+    </item>
+    <item>
+      <title>机器人动起来的那部分成本，落在模拟芯片上</title>
+      <link>https://36kr.com/p/4118595241496832</link>
+      <guid isPermaLink="true">https://36kr.com/p/4118595241496832</guid>
+      <pubDate>Sat, 19 Dec 2026 06:02:54 +0000</pubDate>
+      <author>半导体产业纵横</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261219/v2_f3b2ae8c49d74705b1a9f53068d5ef76@000000@ai_oswg234950oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;物理AI正在把模拟芯片从配角推向前台。</description>
+    </item>
+    <item>
+      <title>除了复原圆明园，GPT-6.3 还能干什么？我总结了10种玩法</title>
+      <link>https://36kr.com/p/4118434823837319</link>
+      <guid isPermaLink="true">https://36kr.com/p/4118434823837319</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:18 +0000</pubDate>
+      <author>寻空</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261219/v2_e1224f738ad64b5b9ae05bb40f5e9908@000000_oswg53927oswg1080oswg459_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;延时摄影、MV、数据音乐、数字衣橱、免费教练，甚至把孩子的画变成动画。</description>
+    </item>
     <item>
       <title>终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍</title>
       <link>https://36kr.com/p/4118543804600585</link>
@@ -206,46 +246,6 @@
       <pubDate>Fri, 18 Dec 2026 11:03:17 +0000</pubDate>
       <author>智能车参考</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_681f412ca8a94290bf588d8c88b5d4be@5888275@ai_oswg825665oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;模型还没发，种子轮已经融到1200万美元</description>
-    </item>
-    <item>
-      <title>联手阿里百度，苹果AI智能想通了？</title>
-      <link>https://36kr.com/p/4117518764134406</link>
-      <guid isPermaLink="true">https://36kr.com/p/4117518764134406</guid>
-      <pubDate>Fri, 18 Dec 2026 11:00:59 +0000</pubDate>
-      <author>壹度Pro</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_6f47769828cc4d2ebb34516fdf96fd65@5888275@ai_oswg891628oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;苹果想补在AI上欠的债。</description>
-    </item>
-    <item>
-      <title>“抱团”造车，玛莎拉蒂能翻身吗？</title>
-      <link>https://36kr.com/p/4117518326321417</link>
-      <guid isPermaLink="true">https://36kr.com/p/4117518326321417</guid>
-      <pubDate>Fri, 18 Dec 2026 10:56:29 +0000</pubDate>
-      <author>豹变</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_0a33c0368272407f85158e2d5094077d@5888275@ai_oswg873401oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;2025年在华销量仅1400多辆，合作新能源车型拟采用尊界品牌，玛莎拉蒂携手中国伙伴造车，有多少人买？</description>
-    </item>
-    <item>
-      <title>今天起，Claude要把电脑上的输入法送走了</title>
-      <link>https://36kr.com/p/4117518123471104</link>
-      <guid isPermaLink="true">https://36kr.com/p/4117518123471104</guid>
-      <pubDate>Fri, 18 Dec 2026 10:48:22 +0000</pubDate>
-      <author>新智元</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_a05d9c92ba1d4cc78964b3535602b19f@5888275@ai_oswg864016oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;一年省下上千元，与OpenAI正面撞车</description>
-    </item>
-    <item>
-      <title>给航天科工、中船集团供货，广东珠海无人艇“小巨人”冲击IPO</title>
-      <link>https://36kr.com/p/4117511702843393</link>
-      <guid isPermaLink="true">https://36kr.com/p/4117511702843393</guid>
-      <pubDate>Fri, 18 Dec 2026 10:39:02 +0000</pubDate>
-      <author>格隆汇新股</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_f6fc747034be4f40bcdaa135402fa2ae@5888275@ai_oswg1027122oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;三年半累计亏损超7亿</description>
-    </item>
-    <item>
-      <title>老黄转当“包租公”，每块GPU先收5美元</title>
-      <link>https://36kr.com/p/4117511408390152</link>
-      <guid isPermaLink="true">https://36kr.com/p/4117511408390152</guid>
-      <pubDate>Fri, 18 Dec 2026 10:37:44 +0000</pubDate>
-      <author>36氪的朋友们</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_3242a491b3f9420398c7a18be7a52c3d@5888275@ai_oswg865960oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;英伟达改变GPU生意模式。</description>
     </item>
   </channel>
 </rss>
