@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/technology</link>
     <description>36氪 - 科技（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:00:57 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户</title>
+      <link>https://36kr.com/p/4118775036760322</link>
+      <guid isPermaLink="true">https://36kr.com/p/4118775036760322</guid>
+      <pubDate>Sat, 19 Dec 2026 10:15:33 +0000</pubDate>
+      <author>机器之心</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261219/v2_fd54e413aca34c139e9e731d1442515a@000000@ai_oswg236651oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;OpenAI 也搞不清自家 AI 做了什么</description>
+    </item>
     <item>
       <title>怎么把普通内存卖得比HBM还赚钱，有人做到了</title>
       <link>https://36kr.com/p/4118788751316871</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 18 Dec 2026 11:13:33 +0000</pubDate>
       <author>36氪的朋友们</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_009fbec65d9e4cd19bd93a6ef746966e@5888275@ai_oswg988670oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;熊伟铭：进入新周期。</description>
-    </item>
-    <item>
-      <title>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</title>
-      <link>https://36kr.com/p/4117520480096256</link>
-      <guid isPermaLink="true">https://36kr.com/p/4117520480096256</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:17 +0000</pubDate>
-      <author>智能车参考</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_681f412ca8a94290bf588d8c88b5d4be@5888275@ai_oswg825665oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;模型还没发，种子轮已经融到1200万美元</description>
     </item>
   </channel>
 </rss>

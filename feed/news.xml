@@ -5,8 +5,24 @@
     <link>https://36kr.com/information/web_news</link>
     <description>36氪 - 最新资讯（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:01:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:00:53 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>「再难再贵也要干」，揭秘一款AI汽车的诞生</title>
+      <link>https://36kr.com/p/4118738892066816</link>
+      <guid isPermaLink="true">https://36kr.com/p/4118738892066816</guid>
+      <pubDate>Sat, 19 Dec 2026 13:40:00 +0000</pubDate>
+      <author>36氪品牌</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261219/v2_f6c3785ab70443c5b3ea3fdc0be2174e@6385117_oswg91884oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;中国汽车产业可能不再需要一个新品牌，但一定需要新的破局点。</description>
+    </item>
+    <item>
+      <title>OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户</title>
+      <link>https://36kr.com/p/4118775036760322</link>
+      <guid isPermaLink="true">https://36kr.com/p/4118775036760322</guid>
+      <pubDate>Sat, 19 Dec 2026 10:15:33 +0000</pubDate>
+      <author>机器之心</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261219/v2_fd54e413aca34c139e9e731d1442515a@000000@ai_oswg236651oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;OpenAI 也搞不清自家 AI 做了什么</description>
+    </item>
     <item>
       <title>怎么把普通内存卖得比HBM还赚钱，有人做到了</title>
       <link>https://36kr.com/p/4118788751316871</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 18 Dec 2026 12:18:43 +0000</pubDate>
       <author>CSDN</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_c0d1288a71b6465cbe7ef712692d6394@5888275@ai_oswg816016oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;网友争论：AI 写的代码，真的能放心用吗？</description>
-    </item>
-    <item>
-      <title>系好安全带，7.6万亿美元，今夜美股史上最大规模期权到期</title>
-      <link>https://36kr.com/p/4117600996511753</link>
-      <guid isPermaLink="true">https://36kr.com/p/4117600996511753</guid>
-      <pubDate>Fri, 18 Dec 2026 12:10:18 +0000</pubDate>
-      <author>36氪的朋友们</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_aecd7ad050b342c2afe500a151664427@5888275@ai_oswg885752oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;7.6万亿美元创历史纪录</description>
-    </item>
-    <item>
-      <title>具身公司的城墙会被大模型“冲垮”吗？</title>
-      <link>https://36kr.com/p/4117598713106696</link>
-      <guid isPermaLink="true">https://36kr.com/p/4117598713106696</guid>
-      <pubDate>Fri, 18 Dec 2026 12:09:31 +0000</pubDate>
-      <author>光锥智能</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261218/v2_451a8b254e6f4c53b414339a9d57abfc@5888275@ai_oswg1044437oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;具身智能提前开始“大逃杀”？</description>
     </item>
   </channel>
 </rss>
