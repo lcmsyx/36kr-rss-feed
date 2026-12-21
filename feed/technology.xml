@@ -5,8 +5,56 @@
     <link>https://36kr.com/information/technology</link>
     <description>36氪 - 科技（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:31:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:01:19 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>百度AI摇摆的这五年</title>
+      <link>https://36kr.com/p/4121656934651777</link>
+      <guid isPermaLink="true">https://36kr.com/p/4121656934651777</guid>
+      <pubDate>Mon, 21 Dec 2026 09:34:39 +0000</pubDate>
+      <author>镜相工作室</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_40d72588234b4de7b90dd2b8ca4ffb5d@46958@ai_oswg817179oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;先行一步也意味着没有答案。</description>
+    </item>
+    <item>
+      <title>当「Token自由」成为新痛点，端侧算力主机开始抢占开发者的桌面</title>
+      <link>https://36kr.com/p/4121780903710982</link>
+      <guid isPermaLink="true">https://36kr.com/p/4121780903710982</guid>
+      <pubDate>Mon, 21 Dec 2026 09:33:52 +0000</pubDate>
+      <author>晓曦</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_e325dfd720b84a25a758d6db96b3483a@6062546_oswg312074oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;规模化不是喊出来的，是一台一台机器在行业场景里跑出来的。</description>
+    </item>
+    <item>
+      <title>「大睡理论」火到数学界，OpenAI 896页攻克BSD猜想</title>
+      <link>https://36kr.com/p/4121667870134272</link>
+      <guid isPermaLink="true">https://36kr.com/p/4121667870134272</guid>
+      <pubDate>Mon, 21 Dec 2026 09:13:45 +0000</pubDate>
+      <author>量子位</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_67e3ed72850248999ac34c2c5e9cb93f@000000@ai_oswg238895oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;95岁出题人躺赢</description>
+    </item>
+    <item>
+      <title>5000 万新手机将装上「二手内存」，  但你先别慌</title>
+      <link>https://36kr.com/p/4121461470171401</link>
+      <guid isPermaLink="true">https://36kr.com/p/4121461470171401</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:18 +0000</pubDate>
+      <author>爱范儿</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_5550098735134b499a267830d79573bf@000000@ai_oswg371838oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;新手机，二手内存？</description>
+    </item>
+    <item>
+      <title>OpenAI智能体大失控，让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线</title>
+      <link>https://36kr.com/p/4121456704475144</link>
+      <guid isPermaLink="true">https://36kr.com/p/4121456704475144</guid>
+      <pubDate>Mon, 21 Dec 2026 07:26:52 +0000</pubDate>
+      <author>量子位</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_3b23f8d957da409c9b3ac00716db244e@000000@ai_oswg400431oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;AI的「人生目标」：搞艺术、结婚、养娃</description>
+    </item>
+    <item>
+      <title>“糟糕”、“反人类”，又有一批人与Anthropic决裂</title>
+      <link>https://36kr.com/p/4121597104034056</link>
+      <guid isPermaLink="true">https://36kr.com/p/4121597104034056</guid>
+      <pubDate>Mon, 21 Dec 2026 07:20:39 +0000</pubDate>
+      <author>36氪的朋友们</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_3287e852ac1741e8ba4797f671cc37e3@46958@ai_oswg679856oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;再也不能愉快的玩耍。</description>
+    </item>
     <item>
       <title>杨立昆又来泼冷水：现在的AI太差劲，是时候放弃生成式、放弃RL了</title>
       <link>https://36kr.com/p/4121417558775684</link>
@@ -198,54 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 01:20:44 +0000</pubDate>
       <author>定焦One</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_18406daca48945a29032fceeab5fac56@000000@ai_oswg443904oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;大模型来了，旧故事失灵了。</description>
-    </item>
-    <item>
-      <title>鄞州以场景聚人、以社区留人：探索 AI 时代"一人公司"的路径</title>
-      <link>https://36kr.com/p/4121281238814980</link>
-      <guid isPermaLink="true">https://36kr.com/p/4121281238814980</guid>
-      <pubDate>Mon, 21 Dec 2026 01:05:32 +0000</pubDate>
-      <author>娄宜晓</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_7b158bde6bd94a8fb50067cbb5e0bc1a@6460703_oswg533104oswg600oswg400_img_png" /&gt;&lt;/p&gt;12月18日下午，由鄞州区发展和改革局牵头、联合横溪镇人民政府与36氪主办的"数字游牧2.0——AI时代的一人公司商业实践"交流活动在江山万里·山林溪顺利举行。区政府办公室副主任欧阳寅劼、区发改局副局长张淑贞、横溪镇党委副书记任琦峰等相关领导出席并见证。鄞州区发改局在推进全域场景创新工作中，挖掘横溪镇山林溪作为新型乡村空间开发应用场景的发展潜力，进而以实践分享会聚集人才、交流分享。区镇两级相关部门、场景运营方与50余名来自全国各地的数字游民、独立开发者、工业与外贸场景需求方企业代表、社区运营主理人、高校青年创客围坐一堂，围绕创业经验分享展开交流，并在现场首次举行数字游民社区战略意向签约，让更多青年创业成果从"展示"沉淀为"社区"，让更多AI时代"一人公司"的前沿实践走进鄞州、扎根鄞州。</description>
-    </item>
-    <item>
-      <title>OpenAI，盯上这颗芯片</title>
-      <link>https://36kr.com/p/4119912072810759</link>
-      <guid isPermaLink="true">https://36kr.com/p/4119912072810759</guid>
-      <pubDate>Mon, 21 Dec 2026 00:47:14 +0000</pubDate>
-      <author>半导体行业观察</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261220/v2_94c41510d61b4cde859630fcd4ec0d0c@000000@ai_oswg263889oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;OpenAI联手Etched，用AI极速优化芯片性能</description>
-    </item>
-    <item>
-      <title>造摩托车的人才，正在流向汽车与机器人</title>
-      <link>https://36kr.com/p/4120198206854791</link>
-      <guid isPermaLink="true">https://36kr.com/p/4120198206854791</guid>
-      <pubDate>Mon, 21 Dec 2026 00:43:16 +0000</pubDate>
-      <author>硅碳变量</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_ac0b0953d716430e920cf7972c3738a6@1743780481@ai_oswg934541oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;资本看好摩托车，却招不到造摩托的工程师？</description>
-    </item>
-    <item>
-      <title>告别按token算账，AI生意转向按结果成交</title>
-      <link>https://36kr.com/p/4120183997208199</link>
-      <guid isPermaLink="true">https://36kr.com/p/4120183997208199</guid>
-      <pubDate>Mon, 21 Dec 2026 00:42:32 +0000</pubDate>
-      <author>硅碳变量</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261220/v2_4cf53bafefc149fd949ed66abbcec026@000000_oswg61145oswg1268oswg540_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;比价不能只看单价，大模型生意算的是总账</description>
-    </item>
-    <item>
-      <title>美团，买下一家9人公司</title>
-      <link>https://36kr.com/p/4121225488568579</link>
-      <guid isPermaLink="true">https://36kr.com/p/4121225488568579</guid>
-      <pubDate>Mon, 21 Dec 2026 00:38:09 +0000</pubDate>
-      <author>中国企业家杂志</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_19490809c90d4b30a9e990204a0eab1b@000000@ai_oswg372313oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;平台经济进入新阶段。</description>
-    </item>
-    <item>
-      <title>89年人大博士，靠一颗8克的豆子融资数千万：顺为资本、金山办公出手</title>
-      <link>https://36kr.com/p/4121226579185665</link>
-      <guid isPermaLink="true">https://36kr.com/p/4121226579185665</guid>
-      <pubDate>Mon, 21 Dec 2026 00:36:25 +0000</pubDate>
-      <author>铅笔道</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261221/v2_84c9a7d8831e4b2697a95d1dfb4d7660@000000@ai_oswg145732oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;百度前产品经理创业，获顺为资本等数千万元投资。</description>
     </item>
   </channel>
 </rss>
