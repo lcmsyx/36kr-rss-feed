@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/web_recommend</link>
     <description>36氪 - 推荐（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:01:40 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>刚重掌英伟达，黄仁勋就开始为离场做准备：亲手写下 CEO 接班人计划，部分芯片只租不卖</title>
+      <link>https://36kr.com/p/4124281848287236</link>
+      <guid isPermaLink="true">https://36kr.com/p/4124281848287236</guid>
+      <pubDate>Wed, 23 Dec 2026 04:02:52 +0000</pubDate>
+      <author>极客邦科技InfoQ</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261223/v2_383e4798ea584c559c2012ab144fd4e6@000000@ai_oswg375289oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;黄仁勋复出披露英伟达接班人计划等多项重大变革</description>
+    </item>
     <item>
       <title>二奢规模化：不是把单店做大，是让货在店与店之间转起来</title>
       <link>https://36kr.com/p/4122822492573955</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 22 Dec 2026 13:53:04 +0000</pubDate>
       <author>凤凰网科技</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261222/v2_14857eebf0b94065982486d97a11e323@46958@ai_oswg633316oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;摘要：小红书宣布将上线众筹，首期面向科技硬件、独立游戏等领域招募项目</description>
-    </item>
-    <item>
-      <title>Opus 5.6 实测：失去信任的旗舰模型，拿了第一也留不住用户</title>
-      <link>https://36kr.com/p/4123331972747272</link>
-      <guid isPermaLink="true">https://36kr.com/p/4123331972747272</guid>
-      <pubDate>Tue, 22 Dec 2026 13:40:32 +0000</pubDate>
-      <author>极客公园</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261222/v2_ca63e66788284a2ca7aceae85a2c7aab@6100851_oswg960458oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;​空间建模与工程冲上榜首，但护栏、误封与权限摩擦正消耗口碑。</description>
     </item>
   </channel>
 </rss>
