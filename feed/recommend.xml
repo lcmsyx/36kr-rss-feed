@@ -5,8 +5,16 @@
     <link>https://36kr.com/information/web_recommend</link>
     <description>36氪 - 推荐（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:03:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:01:11 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
+    <item>
+      <title>最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档</title>
+      <link>https://36kr.com/p/4125767776686857</link>
+      <guid isPermaLink="true">https://36kr.com/p/4125767776686857</guid>
+      <pubDate>Thu, 24 Dec 2026 05:10:11 +0000</pubDate>
+      <author>华南-彭丽</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261224/v2_bb57f2b8d11846f8aa1ef36e946c8700@6310669_oswg1631727oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;测量精度已经达到毫米级分辨率。</description>
+    </item>
     <item>
       <title>2026词元经济观察：词元工厂，正在成为城市竞争的新筹码</title>
       <link>https://36kr.com/p/4125679989953281</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 10:22:42 +0000</pubDate>
       <author>36氪 赵芮</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261223/v2_97d2794463f84443a17abf873b15e4d9@6425360_oswg120755oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;端侧AI竞争，正从智能密度走向单位算力的商业价值。</description>
-    </item>
-    <item>
-      <title>刚重掌英伟达，黄仁勋就开始为离场做准备：亲手写下 CEO 接班人计划，部分芯片只租不卖</title>
-      <link>https://36kr.com/p/4124281848287236</link>
-      <guid isPermaLink="true">https://36kr.com/p/4124281848287236</guid>
-      <pubDate>Wed, 23 Dec 2026 04:02:52 +0000</pubDate>
-      <author>极客邦科技InfoQ</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20261223/v2_383e4798ea584c559c2012ab144fd4e6@000000@ai_oswg375289oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;黄仁勋复出披露英伟达接班人计划等多项重大变革</description>
     </item>
   </channel>
 </rss>
