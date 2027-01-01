@@ -5,7 +5,7 @@
     <link>https://36kr.com/hot-list/catalog</link>
     <description>36氪 - 热门榜（gateway API）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:01:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:00:55 +0000</lastBuildDate>
     <generator>36kr-gateway-rss</generator>
     <item>
       <title>Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队</title>
@@ -64,6 +64,14 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20270101/v2_93fa6a7fefb54f96b6d3f30570eec5a8@000000@ai_oswg503234oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸</title>
+      <link>https://36kr.com/p/4137149690160896</link>
+      <guid isPermaLink="true">https://36kr.com/p/4137149690160896</guid>
+      <pubDate>Fri, 01 Jan 2027 09:38:59 +0000</pubDate>
+      <author>机器之心</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20270101/v2_32785209052441ce84da1bd38506ddb6@000000@ai_oswg413661oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>2027年第一天，全球AI一线大佬集体立下开年Flag，存档待验！</title>
       <link>https://36kr.com/p/4136915012445958</link>
       <guid isPermaLink="true">https://36kr.com/p/4136915012445958</guid>
@@ -80,14 +88,6 @@
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20270101/v2_4581fbf34c064c8bbdfa47acf47a98f3@000000@ai_oswg411287oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸</title>
-      <link>https://36kr.com/p/4137149690160896</link>
-      <guid isPermaLink="true">https://36kr.com/p/4137149690160896</guid>
-      <pubDate>Fri, 01 Jan 2027 09:38:59 +0000</pubDate>
-      <author>机器之心</author>
-      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20270101/v2_32785209052441ce84da1bd38506ddb6@000000@ai_oswg413661oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>HBM，新博弈</title>
       <link>https://36kr.com/p/4136948707239430</link>
       <guid isPermaLink="true">https://36kr.com/p/4136948707239430</guid>
@@ -102,6 +102,22 @@
       <pubDate>Fri, 01 Jan 2027 06:33:57 +0000</pubDate>
       <author>陆玖商业评论</author>
       <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20270101/v2_30e2320a14134601b2203e1219b245ef@000000@ai_oswg191437oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>华为上汽合作调整，尚界主导权归上汽｜36氪独家</title>
+      <link>https://36kr.com/p/4137741513877249</link>
+      <guid isPermaLink="true">https://36kr.com/p/4137741513877249</guid>
+      <pubDate>Fri, 01 Jan 2027 16:08:32 +0000</pubDate>
+      <author>大福星</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20270102/v2_cd8927364c104c1890cbeaa1005227eb@6215398_oswg804806oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会</title>
+      <link>https://36kr.com/p/4137736861886209</link>
+      <guid isPermaLink="true">https://36kr.com/p/4137736861886209</guid>
+      <pubDate>Fri, 01 Jan 2027 16:05:24 +0000</pubDate>
+      <author>大福星</author>
+      <description>&lt;p&gt;&lt;img src="https://img.36krcdn.com/hsossms/20270102/v2_c7a33398dc19402e922af1fa44fe03fa@6215398_oswg866418oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" /&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
